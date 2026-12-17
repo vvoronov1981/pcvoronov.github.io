@@ -486,7 +486,18 @@
                                 <button type="button" class="task-filter-btn" data-filter="done" data-i18n="tasks.planner.filters.done">Done</button>
                             </div>
 
-                            <button type="button" id="clear-completed-tasks" class="task-clear-btn" data-i18n="tasks.planner.clear_completed">Clear completed</button>
+                            <div class="task-planner-actions">
+                                <button type="button" id="export-tasks-btn" class="task-action-btn" title="Export tasks to JSON" aria-label="Export tasks">
+                                    <i class="fas fa-download"></i>
+                                    <span data-i18n="tasks.planner.export">Export</span>
+                                </button>
+                                <button type="button" id="import-tasks-btn" class="task-action-btn" title="Import tasks from JSON" aria-label="Import tasks">
+                                    <i class="fas fa-upload"></i>
+                                    <span data-i18n="tasks.planner.import">Import</span>
+                                </button>
+                                <input type="file" id="import-tasks-file" style="display: none;" accept=".json" aria-hidden="true">
+                                <button type="button" id="clear-completed-tasks" class="task-clear-btn" data-i18n="tasks.planner.clear_completed">Clear completed</button>
+                            </div>
                         </div>
 
                         <div class="task-summary" aria-live="polite">
@@ -562,3 +573,4 @@
     <script src="//code.tidio.co/b11psn3qwvf4bxdsmvydlwpeklm0lx6o.js" async></script>
 </body>
 </html>
+
