@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "services": "Services",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "tasks": "Tasks"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "role": "Frontend Developer",
+    "description": "I create modern, responsive web applications with clean code and beautiful design",
+    "cta_primary": "View Projects",
+    "cta_secondary": "Contact Me",
+    "cta_tasks": "Send a Task",
+    "scroll_down": "Scroll Down"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Get to know me better",
+    "description": "I'm a passionate Frontend Developer with over 10 years of experience in building web applications. I specialize in React, TypeScript, and modern JavaScript frameworks. I love creating intuitive, dynamic user experiences that make people's lives easier.",
+    "more_info": "I'm currently based in Germany and work remotely with clients from around the world. I'm always excited to take on new challenges and collaborate on interesting projects.",
+    "stats": {
+      "years": "Years Experience",
+      "projects": "Projects Completed",
+      "clients": "Happy Clients"
+    }
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "What I work with",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Design",
+    "certifications": "Certifications"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "My recent work",
+    "filter_all": "All",
+    "filter_react": "React",
+    "filter_typescript": "TypeScript",
+    "filter_fullstack": "Full Stack",
+    "view_code": "View Code",
+    "view_demo": "Live Demo",
+    "loading": "Loading projects from GitHub..."
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey",
+    "present": "Present"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's work together",
+    "info": {
+      "title": "Contact Information",
+      "email": "Email",
+      "location": "Location",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "form": {
+      "title": "Send me a message",
+      "name": "Your Name",
+      "name_placeholder": "John Doe",
+      "email": "Your Email",
+      "email_placeholder": "john@example.com",
+      "message": "Your Message",
+      "message_placeholder": "Tell me about your project...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "made_with": "Made with",
+    "by": "by"
+  },
+  "common": {
+    "loading": "Loading...",
+    "back_to_top": "Back to Top"
+  },
+  "services": {
+    "title": "Financial Consulting Services",
+    "subtitle": "Professional financial guidance for your future",
+    "cta": "Get Consultation",
+    "investment": {
+      "title": "Investment Planning",
+      "description": "Strategic investment advice tailored to your financial goals and risk tolerance.",
+      "feature1": "Portfolio diversification strategies",
+      "feature2": "Risk assessment and management",
+      "feature3": "Long-term wealth building plans",
+      "feature4": "Market analysis and insights"
+    },
+    "savings": {
+      "title": "Savings & Budgeting",
+      "description": "Expert guidance on building savings and managing your budget effectively.",
+      "feature1": "Personal budget planning",
+      "feature2": "Emergency fund strategies",
+      "feature3": "Expense tracking systems",
+      "feature4": "Savings goal optimization"
+    },
+    "insurance": {
+      "title": "Insurance Planning",
+      "description": "Comprehensive insurance solutions to protect you and your family.",
+      "feature1": "Life insurance consultation",
+      "feature2": "Health coverage optimization",
+      "feature3": "Property and asset protection",
+      "feature4": "Risk coverage analysis"
+    },
+    "realestate": {
+      "title": "Real Estate Investment",
+      "description": "Guidance on real estate investments and property financing.",
+      "feature1": "Property investment analysis",
+      "feature2": "Mortgage consultation",
+      "feature3": "Real estate market insights",
+      "feature4": "Rental income strategies"
+    },
+    "retirement": {
+      "title": "Retirement Planning",
+      "description": "Secure your future with comprehensive retirement planning strategies.",
+      "feature1": "Pension plan optimization",
+      "feature2": "Retirement income planning",
+      "feature3": "Long-term care planning",
+      "feature4": "Social security maximization"
+    },
+    "tax": {
+      "title": "Tax Optimization",
+      "description": "Legal tax reduction strategies and financial planning.",
+      "feature1": "Tax-efficient investment strategies",
+      "feature2": "Deduction optimization",
+      "feature3": "Tax planning for businesses",
+      "feature4": "Compliance and filing assistance"
+    }
+  },
+  "tasks": {
+    "title": "Customer Task Request",
+    "subtitle": "Send me the work you need done",
+    "note": "This form sends your request directly to my email so I can reply with details and next steps.",
+    "form": {
+      "title": "Create a task request",
+      "name": "Your Name",
+      "name_placeholder": "John Doe",
+      "email": "Your Email",
+      "email_placeholder": "john@example.com",
+      "company": "Company or website",
+      "company_placeholder": "Your company name or URL",
+      "priority": "Priority",
+      "details": "Task details",
+      "details_placeholder": "Describe what you want me to build, fix, or improve...",
+      "timeline": "Preferred timeline",
+      "timeline_placeholder": "For example: this week or by 15 July",
+      "submit": "Send Task Request",
+      "sending": "Sending request...",
+      "success": "Task request sent successfully!",
+      "error": "Failed to send the task request. Please try again."
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "planner": {
+      "title": "Visitor Task Planner",
+      "note": "Visitors can use this mini planner directly in the browser. Tasks stay saved on this device.",
+      "task_name": "Task name",
+      "task_name_placeholder": "Prepare a landing page draft",
+      "deadline": "Deadline",
+      "deadline_prefix": "Due",
+      "no_deadline": "No deadline",
+      "add": "Add task",
+      "added": "Task added to your planner.",
+      "empty": "No tasks yet. Add the first one to start planning.",
+      "clear_completed": "Clear completed",
+      "filters": {
+        "all": "All",
+        "open": "Open",
+        "done": "Done"
+      },
+      "summary": {
+        "total": "Total",
+        "open": "Open",
+        "done": "Done"
+      },
+      "actions": {
+        "mark_open": "Mark as open",
+        "mark_done": "Mark as done",
+        "delete": "Delete task",
+        "edit": "Edit task",
+        "save": "Save",
+        "cancel": "Cancel"
+      },
+      "export": "Export",
+      "import": "Import",
+      "export_empty": "No tasks to export.",
+      "exported": "Tasks exported successfully.",
+      "imported": "Tasks imported successfully.",
+      "import_error": "Failed to import tasks. Make sure the file is valid JSON."
+    },
+    "overdue": "Overdue",
+    "updated": "Task updated."
+  }
+}

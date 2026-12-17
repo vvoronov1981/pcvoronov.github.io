@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "skills": "Fähigkeiten",
+    "services": "Dienstleistungen",
+    "projects": "Projekte",
+    "experience": "Erfahrung",
+    "contact": "Kontakt",
+    "tasks": "Aufgaben"
+  },
+  "hero": {
+    "greeting": "Hallo, ich bin",
+    "role": "Frontend-Entwickler",
+    "description": "Ich erstelle moderne, responsive Webanwendungen mit sauberem Code und schönem Design",
+    "cta_primary": "Projekte ansehen",
+    "cta_secondary": "Kontaktieren",
+    "cta_tasks": "Aufgabe senden",
+    "scroll_down": "Nach unten scrollen"
+  },
+  "about": {
+    "title": "Über mich",
+    "subtitle": "Lernen Sie mich besser kennen",
+    "description": "Ich bin ein leidenschaftlicher Frontend-Entwickler mit über 10 Jahren Erfahrung in der Entwicklung von Webanwendungen. Ich spezialisiere mich auf React, TypeScript und moderne JavaScript-Frameworks. Ich liebe es, intuitive, dynamische Benutzererlebnisse zu schaffen, die das Leben der Menschen einfacher machen.",
+    "more_info": "Ich lebe derzeit in Deutschland und arbeite remote mit Kunden aus der ganzen Welt. Ich freue mich immer über neue Herausforderungen und die Zusammenarbeit an interessanten Projekten.",
+    "stats": {
+      "years": "Jahre Erfahrung",
+      "projects": "Abgeschlossene Projekte",
+      "clients": "Zufriedene Kunden"
+    }
+  },
+  "skills": {
+    "title": "Fähigkeiten & Technologien",
+    "subtitle": "Womit ich arbeite",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Design",
+    "certifications": "Zertifikate"
+  },
+  "projects": {
+    "title": "Projekte",
+    "subtitle": "Meine neuesten Arbeiten",
+    "filter_all": "Alle",
+    "filter_react": "React",
+    "filter_typescript": "TypeScript",
+    "filter_fullstack": "Full Stack",
+    "view_code": "Code ansehen",
+    "view_demo": "Live Demo",
+    "loading": "Projekte werden von GitHub geladen..."
+  },
+  "experience": {
+    "title": "Erfahrung",
+    "subtitle": "Meine berufliche Laufbahn",
+    "present": "Heute"
+  },
+  "contact": {
+    "title": "Kontakt aufnehmen",
+    "subtitle": "Lassen Sie uns zusammenarbeiten",
+    "info": {
+      "title": "Kontaktinformationen",
+      "email": "E-Mail",
+      "location": "Standort",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "form": {
+      "title": "Senden Sie mir eine Nachricht",
+      "name": "Ihr Name",
+      "name_placeholder": "Max Mustermann",
+      "email": "Ihre E-Mail",
+      "email_placeholder": "max@beispiel.de",
+      "message": "Ihre Nachricht",
+      "message_placeholder": "Erzählen Sie mir von Ihrem Projekt...",
+      "submit": "Nachricht senden",
+      "sending": "Wird gesendet...",
+      "success": "Nachricht erfolgreich gesendet!",
+      "error": "Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut."
+    }
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten",
+    "made_with": "Erstellt mit",
+    "by": "von"
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "back_to_top": "Nach oben"
+  },
+  "services": {
+    "title": "Finanzberatungsdienste",
+    "subtitle": "Professionelle finanzielle Beratung für Ihre Zukunft",
+    "cta": "Beratung erhalten",
+    "investment": {
+      "title": "Investitionsplanung",
+      "description": "Strategische Investitionsberatung, die auf Ihre finanziellen Ziele und Risikobereitschaft zugeschnitten ist.",
+      "feature1": "Portfoliodiversifizierungsstrategien",
+      "feature2": "Risikobewertung und -management",
+      "feature3": "Langfristige Vermögensaufbaupläne",
+      "feature4": "Marktanalyse und Einblicke"
+    },
+    "savings": {
+      "title": "Sparen & Budgetierung",
+      "description": "Expertenberatung zum Aufbau von Ersparnissen und effektiver Budgetverwaltung.",
+      "feature1": "Persönliche Budgetplanung",
+      "feature2": "Notfallfondstrategien",
+      "feature3": "Ausgabenverfolgungssysteme",
+      "feature4": "Optimierung von Sparzielen"
+    },
+    "insurance": {
+      "title": "Versicherungsplanung",
+      "description": "Umfassende Versicherungslösungen zum Schutz von Ihnen und Ihrer Familie.",
+      "feature1": "Lebensversicherungsberatung",
+      "feature2": "Optimierung der Krankenversicherung",
+      "feature3": "Eigentums- und Vermögensschutz",
+      "feature4": "Risikodeckungsanalyse"
+    },
+    "realestate": {
+      "title": "Immobilieninvestitionen",
+      "description": "Beratung zu Immobilieninvestitionen und Immobilienfinanzierung.",
+      "feature1": "Immobilieninvestitionsanalyse",
+      "feature2": "Hypothekenberatung",
+      "feature3": "Immobilienmarkteinblicke",
+      "feature4": "Mieteinkommensstrategien"
+    },
+    "retirement": {
+      "title": "Ruhestandsplanung",
+      "description": "Sichern Sie Ihre Zukunft mit umfassenden Ruhestandsplanungsstrategien.",
+      "feature1": "Pensionsplanoptimierung",
+      "feature2": "Ruhestandseinkommensplanung",
+      "feature3": "Langzeitpflegeplanung",
+      "feature4": "Maximierung der Sozialversicherung"
+    },
+    "tax": {
+      "title": "Steueroptimierung",
+      "description": "Legale Steuerreduzierungsstrategien und Finanzplanung.",
+      "feature1": "Steuereffiziente Anlagestrategien",
+      "feature2": "Abzugsoptimierung",
+      "feature3": "Steuerplanung für Unternehmen",
+      "feature4": "Compliance- und Einreichungshilfe"
+    }
+  },
+  "tasks": {
+    "title": "Kundenanfrage für eine Aufgabe",
+    "subtitle": "Senden Sie mir die Arbeit, die erledigt werden soll",
+    "note": "Dieses Formular sendet Ihre Anfrage direkt an meine E-Mail, damit ich mit Details und den nächsten Schritten antworten kann.",
+    "form": {
+      "title": "Aufgabenanfrage erstellen",
+      "name": "Ihr Name",
+      "name_placeholder": "Max Mustermann",
+      "email": "Ihre E-Mail",
+      "email_placeholder": "max@beispiel.de",
+      "company": "Firma oder Website",
+      "company_placeholder": "Name Ihrer Firma oder URL",
+      "priority": "Priorität",
+      "details": "Aufgabendetails",
+      "details_placeholder": "Beschreiben Sie, was ich erstellen, reparieren oder verbessern soll...",
+      "timeline": "Gewünschter Zeitrahmen",
+      "timeline_placeholder": "Zum Beispiel: diese Woche oder bis 15. Juli",
+      "submit": "Aufgabenanfrage senden",
+      "sending": "Anfrage wird gesendet...",
+      "success": "Aufgabenanfrage erfolgreich gesendet!",
+      "error": "Die Aufgabenanfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+    },
+    "priority": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch"
+    },
+    "planner": {
+      "title": "Aufgabenplaner für Besucher",
+      "note": "Besucher können diesen Mini-Planer direkt im Browser nutzen. Die Aufgaben bleiben auf diesem Gerät gespeichert.",
+      "task_name": "Aufgabenname",
+      "task_name_placeholder": "Landingpage-Entwurf vorbereiten",
+      "deadline": "Fällig am",
+      "deadline_prefix": "Fällig",
+      "no_deadline": "Kein Termin",
+      "add": "Aufgabe hinzufügen",
+      "added": "Aufgabe wurde zum Planer hinzugefügt.",
+      "empty": "Noch keine Aufgaben. Fügen Sie die erste hinzu, um zu starten.",
+      "clear_completed": "Erledigte löschen",
+      "filters": {
+        "all": "Alle",
+        "open": "Offen",
+        "done": "Erledigt"
+      },
+      "summary": {
+        "total": "Gesamt",
+        "open": "Offen",
+        "done": "Erledigt"
+      },
+      "actions": {
+        "mark_open": "Als offen markieren",
+        "mark_done": "Als erledigt markieren",
+        "delete": "Aufgabe löschen",
+        "edit": "Aufgabe bearbeiten",
+        "save": "Speichern",
+        "cancel": "Abbrechen"
+      },
+      "export": "Exportieren",
+      "import": "Importieren",
+      "export_empty": "Keine Aufgaben zum Exportieren.",
+      "exported": "Aufgaben erfolgreich exportiert.",
+      "imported": "Aufgaben erfolgreich importiert.",
+      "import_error": "Aufgaben konnten nicht importiert werden. Stellen Sie sicher, dass die Datei ein gültiges JSON ist."
+    },
+    "overdue": "Überfällig",
+    "updated": "Aufgabe aktualisiert."
+  }
+}
